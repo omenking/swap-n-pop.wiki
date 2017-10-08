@@ -1,5 +1,5 @@
 
-If you're interested in the framedata logic:
+If you're interested in the logic:
 
 * Panel
 * Stop time
