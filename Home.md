@@ -1,7 +1,7 @@
 
-If you're interested in the frame data:
+If you're interested in the frame data logic:
 
-* Panel Logic
-* Stop time Logic
-* Shake Logic
-* Garbage Logic
+* Panel
+* Stop time
+* Shake
+* Garbage
