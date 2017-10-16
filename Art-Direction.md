@@ -33,4 +33,4 @@ Asides from our characters, we have not yet decided if our UI should also reflec
 
 Character will appear both as large animated illustration and also small pixel versions. In terms of large character art these characters will need a more or less a 1-to-1 conversion to a low resolution art.
 
-The small pixel art is up to you to take creative control voer
+The small pixel art is up to you to take creative control over
