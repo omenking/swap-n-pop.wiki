@@ -6,9 +6,9 @@ Just another way tickets are organized so we can see overall what needs work.
 * :heavy_exclamation_mark: requires research
 
 ### Game Mechanics
-...
 
 #### Panels
+...
 
 #### Shake time
 ...
@@ -26,6 +26,11 @@ Just another way tickets are organized so we can see overall what needs work.
 * :white_circle: [#63](https://github.com/omenking/swap-n-pop/issues/63) prepare for playload animation garbage
 
 ### Server 
+
+#### Peer-to-Peer
+The server that is responsible for connecting two players and sending data back and forth.
+* :white_circle: [#104](https://github.com/omenking/swap-n-pop/issues/104) when a player times out or quits during a ranked game
+* :white_circle: [#105](https://github.com/omenking/swap-n-pop/issues/105) when a player times out or quits during and unranked game
 
 #### API
 * :white_circle: [#79](https://github.com/omenking/swap-n-pop/issues/79) provision server eg. linode / digital ocean
