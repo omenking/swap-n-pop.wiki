@@ -5,8 +5,9 @@ Just another way tickets are organized so we can see overall what needs work.
 * :heavy_check_mark: this ticket is done
 * :heavy_exclamation_mark: requires research
 
-### Misc
 
+### Misc
+* :heavy_exclamation_mark: [#116](https://github.com/omenking/swap-n-pop/issues/116) move from mocha to jest, and resolve aliases
 * :heavy_exclamation_mark: [#112](https://github.com/omenking/swap-n-pop/issues/112) hosting solution for docs
 * :curly_loop: [#56](https://github.com/omenking/swap-n-pop/issues/56) install webpack
 * :curly_loop: [#57](https://github.com/omenking/swap-n-pop/issues/57) install typescript
