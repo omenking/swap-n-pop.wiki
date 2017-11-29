@@ -27,7 +27,8 @@ Just another way tickets are organized so we can see overall what needs work.
 * :white_circle: [#107](https://github.com/omenking/swap-n-pop/issues/107) Play next round
 
 #### ModePuzzle
-...
+* :curly_loop: [#40](https://github.com/omenking/swap-n-pop/issues/40) Core concept is done with a list of features
+* :curly_loop: [#40](https://github.com/omenking/swap-n-pop/issues/40) Rest like Animations, Menus, Levels need to be polished
 
 #### ModeStory
 ...
