@@ -33,7 +33,11 @@ Just another way tickets are organized so we can see overall what needs work.
 * :heavy_exclamation_mark: Mule character sprites
 
 ### Character Concepts
-
+* :curly_loop: [#73](https://github.com/omenking/swap-n-pop/issues/73) Zephyr's character concept
+* :curly_loop: [#74](https://github.com/omenking/swap-n-pop/issues/74) Kindle's character concept
+* :curly_loop: [#72](https://github.com/omenking/swap-n-pop/issues/72) Florice's character concept
+* :curly_loop: [#75](https://github.com/omenking/swap-n-pop/issues/75) Rat character sprites
+* :curly_loop: [#76](https://github.com/omenking/swap-n-pop/issues/76) Mule character sprites
 
 ### Music/SFX
 ...
