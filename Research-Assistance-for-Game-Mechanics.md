@@ -15,6 +15,9 @@ Look for these experts **Jon_12156**, **Blizner** or **SharpObject**
 
 There's the also [PuzzleGeneral Discord](https://discord.gg/zWMhKre) 
 
+### The Big Doc
+https://docs.google.com/spreadsheets/d/1SsVXHad0z7Dbsqfj-UTd4HZSGCslujkbh7vOan61D1g/edit#gid=1601136205
+
 
 ### When you find knowledge document it
 
