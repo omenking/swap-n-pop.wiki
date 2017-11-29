@@ -70,4 +70,7 @@ To be clear, there is the GUI that is in-game. And there is GUI that is built us
 * :curly_loop: [#100](https://github.com/omenking/swap-n-pop/issues/100) OAuth Steam
 * :curly_loop: [#101](https://github.com/omenking/swap-n-pop/issues/101) OAuth Discord
 
-...
+### Marketing
+
+* :white_circle: [#102](https://github.com/omenking/swap-n-pop/issues/102) Simple Webpage hosted by Github
+* :white_circle: [#103](https://github.com/omenking/swap-n-pop/issues/102) contributing wiki page
