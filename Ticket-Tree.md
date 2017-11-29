@@ -6,6 +6,9 @@ Just another way tickets are organized so we can see overall what needs work.
 * :heavy_exclamation_mark: requires research
 
 ### Game Mechanics
+
+#### Common
+
 * :white_circle: [#109](https://github.com/omenking/swap-n-pop/issues/109) play intro once and loop music based on 1 file
 
 #### ModeVs
