@@ -96,4 +96,4 @@ To be clear, there is the GUI that is in-game. And there is GUI that is built us
 ### Marketing
 
 * :white_circle: [#102](https://github.com/omenking/swap-n-pop/issues/102) Simple Webpage hosted by Github
-* :white_circle: [#103](https://github.com/omenking/swap-n-pop/issues/102) contributing wiki page
+* :heavy_check_mark: [#103](https://github.com/omenking/swap-n-pop/issues/102) contributing wiki page
