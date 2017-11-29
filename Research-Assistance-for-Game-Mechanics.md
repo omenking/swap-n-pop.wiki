@@ -16,4 +16,6 @@ Look for these experts **Jon_12156**, **Blizner** or **SharpObject**
 There's the also [PuzzleGeneral Discord](https://discord.gg/zWMhKre) 
 
 
+### When you find knowledge document it
 
+When you do get knowledge, please, try and add it to the wiki so we can share with everyone.
