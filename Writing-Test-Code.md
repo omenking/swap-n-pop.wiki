@@ -11,6 +11,8 @@ eg.
 * `src/renderer/components/panel.js`
 * `spec/src/renderer/components/panel_spec.js`
 
+### What are we using?
+
 * We are using `mocha` (we might be moving to jest)
 * We use `shoulda` matchers via `chia`
 * We mock objects using `sinon`
