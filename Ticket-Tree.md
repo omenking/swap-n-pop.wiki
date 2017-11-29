@@ -25,7 +25,7 @@ Just another way tickets are organized so we can see overall what needs work.
 ### Stop time
 ...
 
-### Character Sprite Art 
+### Sprite work
 * :curly_loop: [#50](https://github.com/omenking/swap-n-pop/issues/50) Zephyr's character sprites
 * :white_circle: [#59](https://github.com/omenking/swap-n-pop/issues/59) Kindle's character sprites
 * :heavy_exclamation_mark: [#71](https://github.com/omenking/swap-n-pop/issues/71) Florice's character sprites
