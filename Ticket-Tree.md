@@ -70,6 +70,8 @@ The server that is responsible for connecting two players and sending data back 
 * :heavy_exclamation_mark: [#77](https://github.com/omenking/swap-n-pop/issues/77) Rat character sprites
 * :heavy_exclamation_mark: [#78](https://github.com/omenking/swap-n-pop/issues/78) Mule character sprites
 * :heavy_exclamation_mark: [#106](https://github.com/omenking/swap-n-pop/issues/106) Round Counter sprite/concept
+* :white_circle: [#47](https://github.com/omenking/swap-n-pop/issues/47) Pixelate Swap'N'Pop logo
+
 ### Character Concepts
 * :curly_loop: [#73](https://github.com/omenking/swap-n-pop/issues/73) Zephyr's character concept
 * :curly_loop: [#74](https://github.com/omenking/swap-n-pop/issues/74) Kindle's character concept
