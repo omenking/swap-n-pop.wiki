@@ -5,7 +5,16 @@ Just another way tickets are organized so we can see overall what needs work.
 * :heavy_check_mark: this ticket is done
 * :heavy_exclamation_mark: requires research
 
-### Panels
+### Game Mechanics
+...
+
+#### Panels
+
+### Shake time
+...
+
+### Stop time
+...
 
 ### Garbage
 * :white_circle: [#70](https://github.com/omenking/swap-n-pop/issues/70) garbage panels on the stack should trigger stoptime garbage
@@ -36,11 +45,7 @@ Just another way tickets are organized so we can see overall what needs work.
 * :heavy_exclamation_mark: [#93](https://github.com/omenking/swap-n-pop/issues/93) show ranked ladder - GET /users/ranked
 * :heavy_exclamation_mark: [#94](https://github.com/omenking/swap-n-pop/issues/94) show player profile - GET /users/:handle
 
-### Shake time
-...
 
-### Stop time
-...
 
 ### Sprite work
 * :curly_loop: [#50](https://github.com/omenking/swap-n-pop/issues/50) Zephyr's character sprites
