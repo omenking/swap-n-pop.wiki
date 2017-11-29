@@ -16,8 +16,25 @@ Just another way tickets are organized so we can see overall what needs work.
 * :white_circle: [#65](https://github.com/omenking/swap-n-pop/issues/65) send playload animation garbage
 * :white_circle: [#63](https://github.com/omenking/swap-n-pop/issues/63) prepare for playload animation garbage
 
-### Server
-...
+### Server 
+
+#### API
+* :white_circle: provision server eg. linode / digital ocean
+* :white_circle: setup skeleton with a web-framework eg. Phoenix/Elixir
+* :heavy_exclamation_mark: create user - POST /users
+* :heavy_exclamation_mark: update profile  - PUT  /users/:id
+* :heavy_exclamation_mark: send reset password code - POST /reset_passwords
+* :heavy_exclamation_mark: reset password - PUT /reset_passwords/:code
+* :heavy_exclamation_mark: list matches  - GET /matches/:id
+* :heavy_exclamation_mark: save replay - POST /replays/:id
+* :heavy_exclamation_mark: list of games in lobby - GET /matches
+* :heavy_exclamation_mark: create match (for lobby) - POST /matches/:id
+* :heavy_exclamation_mark: update match (end of game) - PUT /matches/:id
+* :heavy_exclamation_mark: show match - POST /matches/:id
+* :heavy_exclamation_mark: who's online - GET /users/online
+* :heavy_exclamation_mark: quickplay - GET /matches/quickplay
+* :heavy_exclamation_mark: show ranked ladder - GET /users/ranked
+* :heavy_exclamation_mark: show player profile - GET /users/:handle
 
 ### Shake time
 ...
