@@ -39,6 +39,7 @@ Just another way tickets are organized so we can see overall what needs work.
 * :heavy_exclamation_mark: [#66](https://github.com/omenking/swap-n-pop/issues/66) garbage preview above playfield garbage
 * :white_circle: [#65](https://github.com/omenking/swap-n-pop/issues/65) send playload animation garbage
 * :white_circle: [#63](https://github.com/omenking/swap-n-pop/issues/63) prepare for playload animation garbage
+* :white_circle: [#110](https://github.com/omenking/swap-n-pop/issues/110) only drop garbage if there is room
 
 ### Server 
 
