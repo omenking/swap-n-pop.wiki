@@ -28,7 +28,7 @@ Just another way tickets are organized so we can see overall what needs work.
 ### Server 
 
 #### Peer-to-Peer
-The server that is responsible for connecting two players and sending data back and forth.
+The server that is responsible for connecting two players and sending data back and forth. `core/server.js`
 * :white_circle: [#104](https://github.com/omenking/swap-n-pop/issues/104) when a player times out or quits during a ranked game
 * :white_circle: [#105](https://github.com/omenking/swap-n-pop/issues/105) when a player times out or quits during and unranked game
 
