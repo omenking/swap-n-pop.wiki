@@ -49,6 +49,8 @@ Just another way tickets are organized so we can see overall what needs work.
 * :white_circle: [#63](https://github.com/omenking/swap-n-pop/issues/63) prepare for playload animation garbage
 * :white_circle: [#110](https://github.com/omenking/swap-n-pop/issues/110) only drop garbage if there is room
 * :heavy_exclamation_mark: [#114](https://github.com/omenking/swap-n-pop/issues/114) shake time should vary based on landing garbage
+* :white_circle: [#118](https://github.com/omenking/swap-n-pop/issues/118) be able to generate multiline garbage blocks #
+
 ### Server 
 
 #### Peer-to-Peer
