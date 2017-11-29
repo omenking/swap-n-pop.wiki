@@ -19,22 +19,22 @@ Just another way tickets are organized so we can see overall what needs work.
 ### Server 
 
 #### API
-* :white_circle: provision server eg. linode / digital ocean
-* :white_circle: setup skeleton with a web-framework eg. Phoenix/Elixir
-* :heavy_exclamation_mark: create user - POST /users
-* :heavy_exclamation_mark: update profile  - PUT  /users/:id
-* :heavy_exclamation_mark: send reset password code - POST /reset_passwords
-* :heavy_exclamation_mark: reset password - PUT /reset_passwords/:code
-* :heavy_exclamation_mark: list matches  - GET /matches/:id
-* :heavy_exclamation_mark: save replay - POST /replays/:id
-* :heavy_exclamation_mark: list of games in lobby - GET /matches
-* :heavy_exclamation_mark: create match (for lobby) - POST /matches/:id
-* :heavy_exclamation_mark: update match (end of game) - PUT /matches/:id
-* :heavy_exclamation_mark: show match - POST /matches/:id
-* :heavy_exclamation_mark: who's online - GET /users/online
-* :heavy_exclamation_mark: quickplay - GET /matches/quickplay
-* :heavy_exclamation_mark: show ranked ladder - GET /users/ranked
-* :heavy_exclamation_mark: show player profile - GET /users/:handle
+* :white_circle: [#79](https://github.com/omenking/swap-n-pop/issues/79) provision server eg. linode / digital ocean
+* :white_circle: [#80](https://github.com/omenking/swap-n-pop/issues/80) setup skeleton with a web-framework eg. Phoenix/Elixir
+* :heavy_exclamation_mark:  [#81](https://github.com/omenking/swap-n-pop/issues/81) create user - POST /users
+* :heavy_exclamation_mark: [#82](https://github.com/omenking/swap-n-pop/issues/82) update profile  - PUT  /users/:id
+* :heavy_exclamation_mark: [#83](https://github.com/omenking/swap-n-pop/issues/83) send reset password code - POST /reset_passwords
+* :heavy_exclamation_mark: [#84](https://github.com/omenking/swap-n-pop/issues/84) reset password - PUT /reset_passwords/:code
+* :heavy_exclamation_mark: [#85](https://github.com/omenking/swap-n-pop/issues/85) list matches  - GET /matches/:id
+* :heavy_exclamation_mark: [#86](https://github.com/omenking/swap-n-pop/issues/86) save replay - POST /replays/:id
+* :heavy_exclamation_mark: [#87](https://github.com/omenking/swap-n-pop/issues/87) list of games in lobby - GET /matches
+* :heavy_exclamation_mark: [#88](https://github.com/omenking/swap-n-pop/issues/88) create match (for lobby) - POST /matches/:id
+* :heavy_exclamation_mark: [#89](https://github.com/omenking/swap-n-pop/issues/89) update match (end of game) - PUT /matches/:id
+* :heavy_exclamation_mark: [#90](https://github.com/omenking/swap-n-pop/issues/90) show match - POST /matches/:id
+* :heavy_exclamation_mark: [#91](https://github.com/omenking/swap-n-pop/issues/91) who's online - GET /users/online
+* :heavy_exclamation_mark: [#92](https://github.com/omenking/swap-n-pop/issues/92) quickplay - GET /matches/quickplay
+* :heavy_exclamation_mark: [#93](https://github.com/omenking/swap-n-pop/issues/93) show ranked ladder - GET /users/ranked
+* :heavy_exclamation_mark: [#94](https://github.com/omenking/swap-n-pop/issues/94) show player profile - GET /users/:handle
 
 ### Shake time
 ...
