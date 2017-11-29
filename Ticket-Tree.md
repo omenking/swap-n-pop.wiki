@@ -10,13 +10,13 @@ Just another way tickets are organized so we can see overall what needs work.
 
 #### Panels
 
-### Shake time
+#### Shake time
 ...
 
-### Stop time
+#### Stop time
 ...
 
-### Garbage
+#### Garbage
 * :white_circle: [#70](https://github.com/omenking/swap-n-pop/issues/70) garbage panels on the stack should trigger stoptime garbage
 * :heavy_exclamation_mark: [#69](https://github.com/omenking/swap-n-pop/issues/69) clearing chain garbage should clear chain garbage that is touching nearby garbage
 * :heavy_exclamation_mark: [#68](https://github.com/omenking/swap-n-pop/issues/68) clearing combo garbage should clear garbage that is touching nearby garbage
