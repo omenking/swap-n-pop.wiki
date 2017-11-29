@@ -49,14 +49,14 @@ When `render` is called we should already _determined_ that game logic. Game log
 
 This is bad:
 
-```
+```js
  render(){
    this.sprite.x += 1
  }
 ```
 
 This is good:
-```
+```js
  render(){
    this.sprite.x += 1
  }
@@ -77,7 +77,7 @@ update() {
 
 However this is not deterministic because you have to be able to go back to any frame. So in this case you need to have a variable such as a `counter` that you will snapshot, and use that counter as the way to manage which frame you are on.
 
-```
+```js
 class Character{
   snap(){
    return [this.counter]
