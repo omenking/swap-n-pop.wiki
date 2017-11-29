@@ -29,8 +29,8 @@ Just another way tickets are organized so we can see overall what needs work.
 * :curly_loop: [#50](https://github.com/omenking/swap-n-pop/issues/50) Zephyr's character sprites
 * :white_circle: [#59](https://github.com/omenking/swap-n-pop/issues/59) Kindle's character sprites
 * :heavy_exclamation_mark: [#71](https://github.com/omenking/swap-n-pop/issues/71) Florice's character sprites
-* :heavy_exclamation_mark: Rat character sprites
-* :heavy_exclamation_mark: Mule character sprites
+* :heavy_exclamation_mark: [#77](https://github.com/omenking/swap-n-pop/issues/77) Rat character sprites
+* :heavy_exclamation_mark: [#78](https://github.com/omenking/swap-n-pop/issues/78) Mule character sprites
 
 ### Character Concepts
 * :curly_loop: [#73](https://github.com/omenking/swap-n-pop/issues/73) Zephyr's character concept
