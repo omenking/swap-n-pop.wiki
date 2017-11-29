@@ -7,6 +7,16 @@ Just another way tickets are organized so we can see overall what needs work.
 
 ### Game Mechanics
 
+#### ModeVs
+...
+
+#### ModePuzzle
+...
+
+#### ModeStory
+...
+
+
 #### Panels
 ...
 
