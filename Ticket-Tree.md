@@ -83,8 +83,24 @@ The server that is responsible for connecting two players and sending data back 
 * :curly_loop: [#75](https://github.com/omenking/swap-n-pop/issues/75) Rat character sprites
 * :curly_loop: [#76](https://github.com/omenking/swap-n-pop/issues/76) Mule character sprites
 
-### Music/SFX
-...
+### Music
+* stage
+* stage critical
+* splash
+* main menu
+
+### SFX
+* menu cursor move 
+* playfield cursor move 
+* confirm
+* cancel 
+* wall rollup
+* wall rolldown
+* countdown blip (3, 2)
+* countdown bleep (1...)
+* garbage landing
+* popping (with 5 alternates)
+* combo
 
 ### HTML5 GUI
 To be clear, there is the GUI that is in-game. And there is GUI that is built using HTML using something such as Mithril. 
