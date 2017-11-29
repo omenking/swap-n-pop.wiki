@@ -7,11 +7,15 @@ Just another way tickets are organized so we can see overall what needs work.
 
 ### Misc
 
-### Game Mechanics
 * :white_circle: [#112](https://github.com/omenking/swap-n-pop/issues/112) hosting solution for docs
 * :curly_loop: [#56](https://github.com/omenking/swap-n-pop/issues/56) install webpack
 * :curly_loop: [#57](https://github.com/omenking/swap-n-pop/issues/57) install typescript
 * :white_circle: [#113](https://github.com/omenking/swap-n-pop/issues/113) have test suite run when any change is made
+* :white_circle: [#16](https://github.com/omenking/swap-n-pop/issues/16) electron app should use auto-update
+* :white_circle: [#44](https://github.com/omenking/swap-n-pop/issues/44) Nightly builds
+
+### Game Mechanics
+
 #### Common
 
 * :white_circle: [#109](https://github.com/omenking/swap-n-pop/issues/109) play intro once and loop music based on 1 file
