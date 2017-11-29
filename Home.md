@@ -4,5 +4,4 @@ Since github issues is unwieldy. Tickets are organized in the [Ticket Tree](http
 
 ### How can I contribute via code?
 
-Read our [contributing guide](https://github.com/omenking/swap-n-pop/wiki/Contributing-Guide)
-
+Read our [Contributing Guide](https://github.com/omenking/swap-n-pop/wiki/Contributing-Guide)
