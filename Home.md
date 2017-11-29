@@ -1,7 +1,8 @@
+### What is there to work on?
 
-If you're interested in the logic:
+Since github issues is unwieldy. Tickets are organized in the [Ticket Tree](https://github.com/omenking/swap-n-pop/wiki/Ticket-Tree) for better visibility. This is not always 1-to-1 but we keep it in-sync the best we can.
 
-* [Panel](https://github.com/omenking/swap-n-pop/wiki/Logic-Panel)
-* [Stop time](https://github.com/omenking/swap-n-pop/wiki/Logic-Stop-time)
-* [Shake time](https://github.com/omenking/swap-n-pop/wiki/Logic-Shake-time)
-* [Garbage](https://github.com/omenking/swap-n-pop/wiki/Logic-Garbage)
+### How can I contribute via code?
+
+Read our [contributing guide](https://github.com/omenking/swap-n-pop/wiki/Contributing-Guide)
+
