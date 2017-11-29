@@ -56,6 +56,7 @@ This is bad:
 ```
 
 This is good:
+
 ```js
  render(){
    this.sprite.x += 1
@@ -69,7 +70,7 @@ One of trickiest things is how do you ensure you can go back to any frame and en
 
 In Phaser you would be tempted to use the built in phaser animations:
 
-```
+```js
 update() {
   this.character.sprite.play("losing");
 }
