@@ -59,5 +59,15 @@ Just another way tickets are organized so we can see overall what needs work.
 ### Music/SFX
 ...
 
-### GUI
+### HTML5 GUI
+To be clear, there is the GUI that is in-game. And there is GUI that is built using HTML using something such as Mithril. 
+
+* :curly_loop: [#95](https://github.com/omenking/swap-n-pop/issues/95) Welcome screen
+* :curly_loop: [#96](https://github.com/omenking/swap-n-pop/issues/96) Sign up Screen
+* :curly_loop: [#97](https://github.com/omenking/swap-n-pop/issues/97) Log in Screen
+* :curly_loop: [#98](https://github.com/omenking/swap-n-pop/issues/98) Forgot Password Screen
+* :curly_loop: [#99](https://github.com/omenking/swap-n-pop/issues/99) Forgot Password Email
+* :curly_loop: [#100](https://github.com/omenking/swap-n-pop/issues/100) OAuth Steam
+* :curly_loop: [#101](https://github.com/omenking/swap-n-pop/issues/101) OAuth Discord
+
 ...
