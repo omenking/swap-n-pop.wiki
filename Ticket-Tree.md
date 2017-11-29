@@ -8,7 +8,7 @@ Just another way tickets are organized so we can see overall what needs work.
 ### Game Mechanics
 
 #### ModeVs
-* :white_circle: [#35](https://github.com/omenking/swap-n-pop/issues/35)  star Counter for rounds won 
+* :white_circle: [#35](https://github.com/omenking/swap-n-pop/issues/35)  Round Counter for rounds won 
 
 #### ModePuzzle
 ...
