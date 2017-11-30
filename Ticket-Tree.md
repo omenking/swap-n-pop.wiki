@@ -25,6 +25,14 @@ Just another way tickets are organized so we can see overall what needs work.
 #### AI
 * :white_circle: [#121](https://github.com/omenking/swap-n-pop/issues/121) write an AI
 
+#### ModeSandbox (Simulator to test out combo, chain, garbage)
+* start, stop, step forward, step backward
+* scrub timeline
+* internal stats
+* import replay
+* set a seed
+* insert panels
+
 #### ModeVs
 * :white_circle: [#35](https://github.com/omenking/swap-n-pop/issues/35)  Round Counter for rounds won 
 * :white_circle: [#107](https://github.com/omenking/swap-n-pop/issues/107) Play next round
