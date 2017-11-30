@@ -22,6 +22,9 @@ Just another way tickets are organized so we can see overall what needs work.
 * :white_circle: [#109](https://github.com/omenking/swap-n-pop/issues/109) play intro once and loop music based on 1 file
 * :white_circle:  [#115](https://github.com/omenking/swap-n-pop/issues/115) be able to override assets from an external directory
 
+#### AI
+*  [#121](https://github.com/omenking/swap-n-pop/issues/121) write an AI
+
 #### ModeVs
 * :white_circle: [#35](https://github.com/omenking/swap-n-pop/issues/35)  Round Counter for rounds won 
 * :white_circle: [#107](https://github.com/omenking/swap-n-pop/issues/107) Play next round
