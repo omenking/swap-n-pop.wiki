@@ -24,6 +24,8 @@ Just another way tickets are organized so we can see overall what needs work.
 
 #### AI
 * :white_circle: [#121](https://github.com/omenking/swap-n-pop/issues/121) write an AI
+* :white_circle: [#122](https://github.com/omenking/swap-n-pop/issues/122)  decouple stack from playfield to be able to run simulations in isolate
+* :white_circle: [#123](https://github.com/omenking/swap-n-pop/issues/123) scoring the cost to operate a move, swap etc...
 
 #### ModeSandbox (Simulator to test out combo, chain, garbage)
 * start, stop, step forward, step backward
