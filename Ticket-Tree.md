@@ -103,7 +103,7 @@ The server that is responsible for connecting two players and sending data back 
 * :heavy_exclamation_mark: [#106](https://github.com/omenking/swap-n-pop/issues/106) Round Counter sprite/concept
 * :white_circle: [#47](https://github.com/omenking/swap-n-pop/issues/47) Pixelate Swap'N'Pop logo
 * :white_circle: [#111](https://github.com/omenking/swap-n-pop/issues/111)  bauble/card sprite
-
+* :white_circle: [#125](https://github.com/omenking/swap-n-pop/issues/125) design a new pixel font for timer
 
 ### Character Concepts
 * :curly_loop: [#73](https://github.com/omenking/swap-n-pop/issues/73) Zephyr's character concept
