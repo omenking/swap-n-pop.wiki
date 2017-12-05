@@ -3,3 +3,6 @@
 
 #### Install Hex (Package Manager)
 `mix local.hex`
+
+### Install Phoenix
+`mix archive.install https://github.com/phoenixframework/archives/raw/master/phx_new.ez`
