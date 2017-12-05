@@ -25,3 +25,4 @@
 `ALTER DATABASE name OWNER TO root`
 
 https://blog.codeship.com/ridiculously-fast-api-authentication-with-phoenix/
+https://blog.codeship.com/an-introduction-to-apis-with-phoenix/
