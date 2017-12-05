@@ -1,21 +1,21 @@
-#### Install Elixir, Erlang and Mix
+##### Install Elixir, Erlang and Mix
 `brew install elixir`
 
-#### Install Hex (Package Manager)
+##### Install Hex (Package Manager)
 `mix local.hex`
 
-### Install Phoenix
+#### Install Phoenix
 `mix archive.install https://github.com/phoenixframework/archives/raw/master/phx_new.ez`
 
-### Scaffold your App
+#### Scaffold your App
 `mix phoenix.new snp_server`
 
-### Run your Phoenix app
+#### Run your Phoenix app
 `cd snp_server`
 `mix phoenix.server`
 
-### If you want Interactive Shell
+#### If you want Interactive Shell
 `iex -S mix phoenix.server`
 
-Before moving on, configure your database in config/dev.exs and run:
+#### Before moving on, configure your database in config/dev.exs and run:
 `mix ecto.create`
