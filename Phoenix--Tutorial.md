@@ -23,3 +23,5 @@
 `CREATE DATABASE snp_dev`
 
 `ALTER DATABASE name OWNER TO root`
+
+https://blog.codeship.com/ridiculously-fast-api-authentication-with-phoenix/
