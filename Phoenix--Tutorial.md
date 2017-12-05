@@ -19,3 +19,7 @@
 
 #### Before moving on, configure your database in config/dev.exs and run:
 `mix ecto.create`
+
+`CREATE DATABASE snp_dev`
+
+`ALTER DATABASE name OWNER TO root`
