@@ -8,4 +8,4 @@
 `mix archive.install https://github.com/phoenixframework/archives/raw/master/phx_new.ez`
 
 ### Scaffold your App
-mix phoenix.new snp_server
+`mix phoenix.new snp_server`
