@@ -9,3 +9,13 @@
 
 ### Scaffold your App
 `mix phoenix.new snp_server`
+
+### Run your Phoenix app
+`cd snp_server`
+`mix phoenix.server`
+
+### If you want Interactive Shell
+`iex -S mix phoenix.server`
+
+Before moving on, configure your database in config/dev.exs and run:
+`mix ecto.create`
