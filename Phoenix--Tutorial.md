@@ -26,3 +26,4 @@
 
 https://blog.codeship.com/ridiculously-fast-api-authentication-with-phoenix/
 https://blog.codeship.com/an-introduction-to-apis-with-phoenix/
+https://gist.github.com/nikneroz/ba698a120bc037801f45328855cbdca8
