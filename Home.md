@@ -1,7 +1,6 @@
-### What is there to work on?
+### Swap-N-Pop Wiki Book
 
-Since github issues is unwieldy. Tickets are organized in the [Ticket Tree](https://github.com/omenking/swap-n-pop/wiki/Ticket-Tree) for better visibility. This is not always 1-to-1 but we keep it in-sync the best we can.
+All information regarding the game is managed on a gitbook which is much more readable.
+Things you may find are how to contribute code to the game, how to change existing textures with your own ones or how some of the core game works! Any feedback is welcome #Skytrias
 
-### How can I contribute via code?
-
-Read our [Contributing Guide](https://github.com/omenking/swap-n-pop/wiki/Contributing-Guide)
+https://omenking.gitbooks.io/swap-n-pop/
